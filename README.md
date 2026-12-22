@@ -1,63 +1,82 @@
-# Animation Book Store UI
+<div align="right">
 
-Sebuah proyek Flutter yang menampilkan implementasi antarmuka pengguna (UI) untuk aplikasi toko buku dengan fokus pada animasi yang menarik dan pengalaman pengguna yang mulus.
+**English** · [Bahasa Indonesia](README.id.md)
 
-## 📖 Deskripsi Proyek
+</div>
 
-Proyek ini adalah sebuah prototipe aplikasi mobile yang mensimulasikan etalase sebuah toko buku. Tujuannya adalah untuk menunjukkan bagaimana Flutter dapat digunakan untuk membangun UI yang indah dan interaktif. Aplikasi ini terdiri dari dua halaman utama:
+# Rakbuku: animated book store app
 
-1.  **Halaman Beranda**: Menampilkan koleksi buku dalam sebuah daftar.
-2.  **Halaman Detail**: Menampilkan informasi lebih rinci tentang buku yang dipilih, lengkap dengan animasi transisi yang menarik dari halaman beranda.
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
 
-## ✨ Teknologi yang Digunakan
+Rakbuku shows a book store catalogue with motion. A home list of book covers opens into a detail page through a shared transition, so the chosen cover travels from the list to the detail view.
 
-- **Framework**: Flutter
-- **Bahasa**: Dart
-- **Ikon**: Cupertino Icons & Ikon Kustom
+**Product form:** a mobile app for Android and iOS. It is an animation and UI study with sample books, not a store.
 
-## ⚙️ Cara Instalasi
+## Table of contents
 
-1.  Pastikan Anda telah menginstal [Flutter SDK](https://flutter.dev/docs/get-started/install) di komputer Anda.
-2.  Clone repositori ini:
-    ```bash
-    git clone https://github.com/your-username/Animation-Book-Store-UI.git
-    ```
-3.  Pindah ke direktori proyek:
-    ```bash
-    cd Animation-Book-Store-UI
-    ```
-4.  Instal semua dependensi yang dibutuhkan:
-    ```bash
-    flutter pub get
-    ```
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
 
-## 🚀 Cara Menjalankan
+## Background
 
-1.  Pastikan Anda memiliki emulator yang sedang berjalan atau perangkat fisik yang terhubung.
-2.  Jalankan aplikasi dengan perintah berikut:
-    ```bash
-    flutter run
-    ```
+A catalogue feels flat when every tap swaps one screen for another. This project practises hero transitions and staged animations in Flutter so that browsing books keeps the user's place in view.
 
-## 📂 Struktur Folder
+## Features
 
-Berikut adalah gambaran umum struktur folder penting dalam proyek ini:
+**Catalogue**
+- Home page with a list of books, covers, titles and short blurbs.
+- Detail page with the book's description and price.
 
-```
-.
-├── android/      # Kode spesifik untuk platform Android
-├── assets/       # Berisi file aset seperti gambar dan font
-│   ├── fonts/
-│   └── images/
-├── ios/          # Kode spesifik untuk platform iOS
-├── lib/          # Direktori utama untuk kode Dart aplikasi
-│   ├── main.dart   # Titik masuk utama aplikasi
-│   ├── pages/      # Berisi file-file untuk setiap halaman (Beranda, Detail)
-│   └── shared/     # Widget, model data, dan utilitas yang digunakan bersama
-├── test/         # Berisi file-file untuk pengujian
-└── pubspec.yaml  # Mendefinisikan metadata dan dependensi proyek
+**Motion**
+- Shared cover transition from the list to the detail page.
+- Animated entry of the detail content.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
 ```
 
-## 🤝 Kontribusi
+## Tech stack
 
-Kontribusi sangat diterima! Jika Anda memiliki ide untuk perbaikan atau menemukan bug, silakan buka *issue* atau kirimkan *pull request*.
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `>=3.0.2 <4.0.0`) |
+
+## Testing
+
+No project tests yet. The only test is the counter test that `flutter create` generates, and it does not match this app.
+
+## Status
+
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
+
+## Getting started
+
+### Requirements
+
+- Flutter 3.10 or a later 3.x release (Dart SDK `>=3.0.2 <4.0.0`)
+
+### Run
+
+```bash
+git clone https://github.com/Rizky28eka/rakbuku.git
+cd rakbuku
+flutter pub get
+flutter run
+```
+
+## Author
+
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
